@@ -1,0 +1,125 @@
+/* ============================================
+   读书博主主题 · 暖色简洁
+   改配色只需动下面 :root 里的变量
+   ============================================ */
+
+:root {
+  --bg: #faf6f1;           /* 页面背景：暖米白 */
+  --card: #fffcf8;         /* 卡片背景：略浅 */
+  --text: #3d3229;         /* 正文：暖深棕 */
+  --text-soft: #7a6b5d;    /* 次要文字 */
+  --accent: #b85c38;       /* 主色：陶土暖橙 */
+  --accent-light: #e8d5c4; /* 浅 accent：分隔线、标签底 */
+  --border: #e8dfd4;       /* 边框 */
+  --highlight: #f5ebe0;    /* 高亮块背景 */
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 48px 24px 64px;
+  line-height: 1.75;
+}
+
+/* 标题用衬线，更有读书/杂志感 */
+h1, h2 {
+  font-family: Georgia, "Songti SC", "SimSun", serif;
+  font-weight: normal;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.site-tag {
+  display: inline-block;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  background-color: var(--accent-light);
+  padding: 4px 14px;
+  border-radius: 20px;
+  margin-bottom: 16px;
+}
+
+h1 {
+  color: var(--text);
+  font-size: 1.75rem;
+  margin: 0 0 12px;
+  line-height: 1.4;
+}
+
+.intro {
+  font-size: 16px;
+  color: var(--text-soft);
+  margin: 0;
+}
+
+main {
+  margin-bottom: 48px;
+}
+
+h2 {
+  color: var(--text);
+  font-size: 1.15rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 10px;
+  margin: 32px 0 16px;
+}
+
+.highlight {
+  background-color: var(--highlight);
+  border-left: 3px solid var(--accent);
+  padding: 14px 18px;
+  border-radius: 0 6px 6px 0;
+  margin: 24px 0;
+  color: var(--text-soft);
+  font-size: 15px;
+}
+
+ul {
+  list-style: none;
+  background-color: var(--card);
+  padding: 8px 0;
+  margin: 0;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+li {
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+  font-size: 15px;
+}
+
+li:last-child {
+  border-bottom: none;
+}
+
+li::before {
+  content: "·";
+  color: var(--accent);
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.page-footer {
+  text-align: center;
+  font-size: 12px;
+  color: var(--text-soft);
+  letter-spacing: 0.05em;
+}
+
+.page-footer p {
+  margin: 0;
+}
